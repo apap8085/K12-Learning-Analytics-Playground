@@ -1,0 +1,6 @@
+course_id,course_name,category,enrolled_students,completed_students,completion_rate,average_score,instructor_rating
+CRS001,Mathematics,STEM,184,133,72.3,78.1,4.3
+CRS002,Science,STEM,204,181,88.7,84.1,4.4
+CRS003,English,Core,160,123,76.9,75.0,3.8
+CRS004,History,Core,229,142,62.0,75.1,3.9
+CRS005,Computer Science,STEM,398,254,63.8,73.7,3.6
