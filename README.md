@@ -2,6 +2,12 @@
 
 A portfolio application demonstrating educational data analysis using **synthetic data only**.
 
+## Project Links
+
+- [Live Application](https://k12-learning-analytics-playground-hnjwnemtka4u9djvh8zwl5.streamlit.app)
+- [Detailed Project Case Study](docs/K12_Learning_Analytics_Case_Study.md)
+- [Source Code](https://github.com/apap8085/K12-Learning-Analytics-Playground)
+- 
 ## New enhancements
 1. **Business Insights:** descriptive findings and suggested administrator actions.
 2. **SQL Challenges:** 10 practical SQL tasks with hints, query execution and reference solutions.
